@@ -1,5 +1,12 @@
 {
-  "appId": "com.chercheur.master365",
-  "appName": "Chercheur 365",
-  "webDir": "www"
+  "name": "Researsher 3.0",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
 }
